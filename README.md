@@ -27,7 +27,7 @@ kalkulator/
 ├── css/style.css               Gaya
 ├── js/core/gauss-jordan.js     Logika RREF dan format angka
 ├── js/pages/calculator.js      DOM, input, dan tampilan langkah
-├── docs/audit.md                  Audit dan refactoring
+├── docs/audit.md                 Audit dan refactoring
 ├── tests/gauss-jordan.test.js  Uji unit Node test runner
 ├── legacy/script.original.js   Salinan asli sebelum refactoring
 └── package.json
