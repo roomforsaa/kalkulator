@@ -27,6 +27,7 @@ kalkulator/
 ├── css/style.css               Gaya
 ├── js/core/gauss-jordan.js     Logika RREF dan format angka
 ├── js/pages/calculator.js      DOM, input, dan tampilan langkah
+├── docs/audit.md                  Audit dan refactoring
 ├── tests/gauss-jordan.test.js  Uji unit Node test runner
 ├── legacy/script.original.js   Salinan asli sebelum refactoring
 └── package.json
@@ -40,6 +41,7 @@ npm test
 
 Uji mencakup sistem 2×2 dan 3×3 dengan solusi tunggal, sistem tidak konsisten,
 sistem dengan variabel bebas, serta pembuktian bahwa matriks input tidak diubah.
+`npm test` meloloskan 5 tes. Bukti perhitungan: `CALC-010` untuk sistem 3×3.
 `gaussJordan` kini mengeksekusi eliminasi maju dan mundur, sehingga hasilnya
 benar-benar RREF, bukan sekadar bentuk baris tangga.
 
